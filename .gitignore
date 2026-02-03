@@ -1,0 +1,35 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project specific
+bridge/inbox.txt
+bridge/outbox.json
+bridge/attachments/
+output/
+logs/
+assets/resume.pdf
+
+# Keep directory structure
+!bridge/.gitkeep
+!output/.gitkeep
+!logs/.gitkeep
+!assets/.gitkeep

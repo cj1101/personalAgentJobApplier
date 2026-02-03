@@ -1,0 +1,127 @@
+# config/profile.yaml
+# The single source of truth for all job applications
+
+settings:
+  daily_limit_corporate: 20
+  daily_limit_service: 10
+  browser_profile_path: "AUTO_DETECT"  # Script will find local Chrome path
+  scheduler_time: "12:00"  # When to run daily cycles
+  pause_on_unknown_field: true  # Pause and ask user for unknown form fields
+
+contact_info:
+  first_name: "Charles"
+  last_name: "Suarez"
+  full_name: "Charles Suarez"
+  email: "csuarez19@fordham.edu"
+  phone: "+1 (512) 987-4449"
+  linkedin: "https://www.linkedin.com/in/charles-suarez"
+  portfolio_site: "https://charlie.suarezhouse.net"
+  location: "Fort Greene, Brooklyn, NY"
+  city: "Brooklyn"
+  state: "NY"
+  zip_code: "11205"  # Add if needed
+  country: "United States"
+
+education:
+  - university: "Fordham University, Gabelli School of Business"
+    degree: "Bachelor of Science, Business Administration"
+    graduation_date: "05/2026"
+    gpa: "3.7/4.0"
+    major: "Business Administration (Strategic Consulting, IT Strategy)"
+    minor: ""
+
+# Context for CORPORATE Applications
+experience_corporate:
+  - company: "Breadsmith Franchising, Inc."
+    role: "Consulting Project AI Engineer"
+    duration: "Jan 2025 - May 2025"
+    description: "Led AI-driven consulting initiatives for franchise optimization"
+  - company: "Game Worker Solidarity Project"
+    role: "Automation Specialist"
+    duration: "May 2024 - Nov 2024"
+    description: "Developed automation tools for worker advocacy and organization"
+
+# Context for SERVICE Applications (Bot will also scrape portfolio_site)
+experience_service:
+  - role: "Hospitality / Front of House"
+    source: "See https://charlie.suarezhouse.net for detailed service history"
+    key_skills:
+      - "Customer service"
+      - "POS systems"
+      - "Team collaboration"
+      - "Fast-paced environment"
+
+legal:
+  us_citizenship: true
+  eu_work_authorization: false
+  require_sponsorship:
+    us: false
+    eu: true
+  authorized_to_work_us: true
+  over_18: true
+
+# Job search configuration
+search_config:
+  corporate:
+    locations:
+      - "New York, NY"
+      - "Paris, France"
+      - "London, UK"
+    keywords_nyc:
+      - "Junior AI Analyst"
+      - "Strategy Consultant"
+      - "Business Analyst"
+    keywords_eu:
+      - "AI Strategy Consultant"
+    filters:
+      job_type: "Full-Time"
+      experience_level: ["Entry", "Associate"]
+    sponsorship_keywords:
+      - "visa sponsorship"
+      - "work permit"
+      - "sponsorship available"
+      - "willing to sponsor"
+
+  service:
+    locations:
+      - "Brooklyn, NY"
+    neighborhoods:
+      - "Fort Greene"
+      - "Downtown Brooklyn"
+      - "Williamsburg"
+      - "DUMBO"
+      - "Cobble Hill"
+    keywords:
+      - "Server"
+      - "Waiter"
+      - "Bartender"
+      - "Front of House"
+      - "Host"
+      - "Food Runner"
+    filters:
+      job_type: "Part-Time"
+    reject_keywords:
+      - "Manager"
+      - "Head Chef"
+      - "Executive"
+      - "Director"
+
+# Cover letter settings
+cover_letter:
+  corporate:
+    tone: "Professional, Ambitious"
+    language: "auto"  # Auto-detect based on job posting
+    key_phrases: []
+  service:
+    tone: "Reliable, Friendly, Local Student"
+    language: "English"
+    key_phrases:
+      - "I live in Fort Greene and can start immediately."
+      - "Flexible schedule as a local student."
+
+# File paths
+paths:
+  resume: "assets/resume.pdf"
+  cover_letters_output: "output/cover_letters/"
+  screenshots: "output/screenshots/"
+  logs: "logs/"
